@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ختم لجنة الرأفة الرسمي">
+  <defs>
+    <linearGradient id="sealGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e6a2" />
+      <stop offset="35%" stop-color="#d4af37" />
+      <stop offset="68%" stop-color="#8c6718" />
+      <stop offset="100%" stop-color="#e5c158" />
+    </linearGradient>
+
+    <linearGradient id="sealCamel" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#855e2e" />
+      <stop offset="50%" stop-color="#c89d66" />
+      <stop offset="100%" stop-color="#ebd0a5" />
+    </linearGradient>
+
+    <radialGradient id="sealCenter" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#2b1f16" />
+      <stop offset="70%" stop-color="#140e0a" />
+      <stop offset="100%" stop-color="#0b0806" />
+    </radialGradient>
+
+    <filter id="sealEmboss" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.75" />
+    </filter>
+  </defs>
+
+  <!-- Milled Brass Outer Seal Disk -->
+  <circle cx="100" cy="100" r="92" fill="url(#sealGold)" />
+  <circle cx="100" cy="100" r="88" fill="#110c08" />
+  <circle cx="100" cy="100" r="84" fill="none" stroke="url(#sealGold)" stroke-width="2" />
+  <circle cx="100" cy="100" r="78" fill="none" stroke="url(#sealCamel)" stroke-width="1.5" stroke-dasharray="3 4" />
+  <circle cx="100" cy="100" r="71" fill="url(#sealCenter)" stroke="url(#sealGold)" stroke-width="1.8" />
+
+  <!-- Corner Rosette Dots (Top, Bottom, Left, Right) -->
+  <g fill="url(#sealGold)">
+    <circle cx="100" cy="20" r="3" />
+    <circle cx="100" cy="180" r="3" />
+    <circle cx="20" cy="100" r="3" />
+    <circle cx="180" cy="100" r="3" />
+  </g>
+
+  <!-- Central Embossed Shield & Approval Nib -->
+  <g filter="url(#sealEmboss)">
+    <path d="M100,48 L138,63 L138,98 C138,125 121,143 100,154 C79,143 62,125 62,98 L62,63 Z"
+          fill="#1b140f" stroke="url(#sealGold)" stroke-width="3" stroke-linejoin="round" />
+    <path d="M100,56 L130,68 L130,97 C130,119 116,134 100,144 C84,134 70,119 70,97 L70,68 Z"
+          fill="none" stroke="url(#sealCamel)" stroke-width="1" opacity="0.8" />
+
+    <!-- Official Check & Nib Mark -->
+    <path d="M82,101 L95,114 L121,84" fill="none" stroke="url(#sealGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="100" cy="70" r="3.5" fill="url(#sealCamel)" />
+  </g>
+</svg>
